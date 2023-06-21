@@ -6,7 +6,7 @@ Next, install all the requirements (you'll need a recent version of Ruby install
 
 `bundle install`
 
-Finally, to build the site (including its static API), run:
+Finally, build the site (including its static API) by running:
 
 `bundle exec tasks/publish`
 
